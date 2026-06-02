@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <base href="../">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt — Schasenpu Tierheim</title>
+  <meta name="description" content="So erreichst du uns: Anschrift, Öffnungszeiten, Telefon, E-Mail und Kontaktformular für Vermittlungs-, Paten- und Ehrenamtsanfragen.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark">🐾</span>
+      <span class="brand-text">Schasenpu<small>Tierheim</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Hauptnavigation">
+      <a href="/">Start</a>
+      <a href="hunde/">Unsere Hunde</a>
+      <a href="ueber-uns/">Über uns</a>
+      <a href="helfen/">Helfen</a>
+      <a href="kontakt/">Kontakt</a>
+    </nav>
+    <a class="nav-cta" href="helfen/">Patenschaft</a>
+  </div>
+</header>
+
+
+<section class="hero" style="padding:3.5rem 0 2.5rem;">
+  <div class="container">
+    <span class="eyebrow">Kontakt</span>
+    <h1>Schreib uns.</h1>
+    <p class="hero-lead">Ob du einen Hund kennenlernen, Pate werden oder ehrenamtlich helfen willst — wir freuen uns auf deine Nachricht.</p>
+  </div>
+</section>
+
+<section style="padding-top:2.5rem;">
+  <div class="container two-col">
+    <div>
+      <form class="form-grid" action="mailto:hallo@schasenpu.example" method="post" enctype="text/plain">
+        <label>Dein Name
+          <input type="text" name="name" required>
+        </label>
+        <label>E-Mail
+          <input type="email" name="email" required>
+        </label>
+        <label>Telefon (optional)
+          <input type="tel" name="phone">
+        </label>
+        <label>Worum geht es?
+          <select name="topic" required>
+            <option value="">Bitte wählen</option>
+            <option>Vermittlung — bestimmter Hund</option>
+            <option>Vermittlung — allgemein</option>
+            <option>Patenschaft</option>
+            <option>Ehrenamt</option>
+            <option>Sachspende</option>
+            <option>Sonstiges</option>
+          </select>
+        </label>
+        <label>Nachricht
+          <textarea name="message" required placeholder="Wenn es um einen bestimmten Hund geht, schreib gern seinen Namen."></textarea>
+        </label>
+        <label style="flex-direction:row; align-items:flex-start; gap:0.6rem;">
+          <input type="checkbox" required style="width:auto; margin-top:0.3rem;">
+          <span style="font-size:0.85rem;">Ich habe die <a href="datenschutz/">Datenschutzhinweise</a> gelesen und bin damit einverstanden, dass meine Angaben zur Bearbeitung der Anfrage genutzt werden.</span>
+        </label>
+        <button type="submit" class="btn btn-primary" style="justify-self:start;">Nachricht senden</button>
+      </form>
+    </div>
+    <div>
+      <div class="contact-info">
+        <h3>Tierheim Schasenpu e.V.</h3>
+        <p class="muted">Waldweg 42<br>00000 Beispielstadt<br>Deutschland</p>
+        <h3>Telefon</h3>
+        <p class="muted">+49 (0)000 1234567<br><small>Mo–Fr 9–12 Uhr, Di–Sa 14–17 Uhr</small></p>
+        <h3>E-Mail</h3>
+        <p class="muted">hallo@schasenpu.example<br>vermittlung@schasenpu.example</p>
+        <h3>Besuchszeiten</h3>
+        <p class="muted">Di–Sa: 14:00–17:00<br>So &amp; Mo: geschlossen<br><small>Vermittlungsgespräche nur nach Termin</small></p>
+        <h3>Notfall</h3>
+        <p class="muted">Wenn du außerhalb der Zeiten einen verletzten oder ausgesetzten Hund findest: <strong>0173 0000000</strong></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="brand brand-footer">
+        <span class="brand-mark">🐾</span>
+        <span class="brand-text">Schasenpu<small>Tierheim seit 1998</small></span>
+      </div>
+      <p class="muted">Wir geben heimatlosen Hunden ein zweites Zuhause — durch Pflege, Vermittlung und Aufklärung.</p>
+    </div>
+    <div>
+      <h4>Schnellzugriff</h4>
+      <ul class="footer-links">
+        <li><a href="hunde/">Unsere Hunde</a></li>
+        <li><a href="helfen/">Patenschaft &amp; Spenden</a></li>
+        <li><a href="kontakt/">Kontakt</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Besuchszeiten</h4>
+      <p class="muted">Di–Sa: 14:00–17:00<br>So &amp; Mo: geschlossen<br>Vermittlung nur nach Termin</p>
+    </div>
+    <div>
+      <h4>Rechtliches</h4>
+      <ul class="footer-links">
+        <li><a href="impressum/">Impressum</a></li>
+        <li><a href="datenschutz/">Datenschutz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Tierheim Schasenpu e.V.</span>
+    <span class="muted">Prototyp — Inhalte fiktiv</span>
+  </div>
+</footer>
+
+</body>
+</html>

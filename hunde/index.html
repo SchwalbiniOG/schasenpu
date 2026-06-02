@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <base href="../">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unsere Hunde — Schasenpu Tierheim</title>
+  <meta name="description" content="Alle aktuell vermittelbaren Hunde bei Schasenpu. Lerne unsere Schützlinge kennen — mit Charakter, Geschichte und Hinweisen zur Vermittlung.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark">🐾</span>
+      <span class="brand-text">Schasenpu<small>Tierheim</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Hauptnavigation">
+      <a href="/">Start</a>
+      <a href="hunde/">Unsere Hunde</a>
+      <a href="ueber-uns/">Über uns</a>
+      <a href="helfen/">Helfen</a>
+      <a href="kontakt/">Kontakt</a>
+    </nav>
+    <a class="nav-cta" href="helfen/">Patenschaft</a>
+  </div>
+</header>
+
+
+<section class="hero" style="padding:3.5rem 0 2.5rem;">
+  <div class="container">
+    <span class="eyebrow">Vermittelbar</span>
+    <h1>Unsere Hunde</h1>
+    <p class="hero-lead">Klick einen Hund an, um seine Geschichte und Details zu sehen. Bei Interesse: über das Kontaktformular ein Kennenlernen anfragen.</p>
+  </div>
+</section>
+
+<section style="padding-top:2.5rem;">
+  <div class="container">
+    <div class="dog-filter">
+      <button class="active" data-filter="all">Alle</button>
+      <button data-filter="familienfreundlich">Familienfreundlich</button>
+      <button data-filter="sportlich">Sportlich</button>
+      <button data-filter="Senior">Senioren</button>
+      <button data-filter="Anfänger">Für Anfänger</button>
+      <button data-filter="Erfahrung erforderlich">Erfahren</button>
+    </div>
+    <div class="dog-grid" id="dogs-list"></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="brand brand-footer">
+        <span class="brand-mark">🐾</span>
+        <span class="brand-text">Schasenpu<small>Tierheim seit 1998</small></span>
+      </div>
+      <p class="muted">Wir geben heimatlosen Hunden ein zweites Zuhause — durch Pflege, Vermittlung und Aufklärung.</p>
+    </div>
+    <div>
+      <h4>Schnellzugriff</h4>
+      <ul class="footer-links">
+        <li><a href="hunde/">Unsere Hunde</a></li>
+        <li><a href="helfen/">Patenschaft &amp; Spenden</a></li>
+        <li><a href="kontakt/">Kontakt</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Besuchszeiten</h4>
+      <p class="muted">Di–Sa: 14:00–17:00<br>So &amp; Mo: geschlossen<br>Vermittlung nur nach Termin</p>
+    </div>
+    <div>
+      <h4>Rechtliches</h4>
+      <ul class="footer-links">
+        <li><a href="impressum/">Impressum</a></li>
+        <li><a href="datenschutz/">Datenschutz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 Tierheim Schasenpu e.V.</span>
+    <span class="muted">Prototyp — Inhalte fiktiv</span>
+  </div>
+</footer>
+
+<script>
+window.DOGS = [
+  { id:"bruno", name:"Bruno", breed:"Labrador-Mix", age:"5 Jahre", sex:"Rüde", size:"groß", weight:"32 kg", tone:1, emoji:"🦮",
+    tags:["familienfreundlich","verträglich","Anfänger"],
+    short:"Sanftmütiger Strahlemann, der am liebsten überallhin mitkommt.",
+    story:"Bruno kam zu uns, als seine Besitzerin in ein Pflegeheim umziehen musste. Er ist es gewohnt, mitten im Familienleben zu stehen, und hat ein sonniges Wesen. Auf Spaziergängen läuft er locker an der Leine, im Auto fährt er entspannt mit. Er kennt Grundkommandos und lernt schnell — wenn Leberwurst im Spiel ist, sogar Tricks.",
+    likes:"lange Spaziergänge, Kuscheln auf dem Sofa, Wasser",
+    notes:"Bruno verträgt sich mit anderen Hunden und kennt Katzen. Kinder ab 6 Jahren sind ideal." },
+  { id:"luna", name:"Luna", breed:"Border Collie", age:"3 Jahre", sex:"Hündin", size:"mittel", weight:"19 kg", tone:2, emoji:"🐕‍🦺",
+    tags:["sportlich","intelligent","Erfahrung gewünscht"],
+    short:"Schlauer Wirbelwind, der Kopfarbeit und Bewegung braucht.",
+    story:"Luna wurde aus einer überforderten Hobby-Zucht gerettet. Sie ist hochintelligent, lernwillig und braucht Menschen, die ihr Aufgaben geben — Mantrailing, Agility oder Dogfrisbee wären ein Traum für sie. Anfangs etwas zurückhaltend, taut sie nach wenigen Tagen vollständig auf.",
+    likes:"Suchspiele, Bälle, Hundesport, kühles Wetter",
+    notes:"Möglichst ohne Kleinkinder. Hundeerfahrung wäre wichtig — sie ist sensibel und liest jede Stimmung." },
+  { id:"oskar", name:"Oskar", breed:"Mischling", age:"9 Jahre", sex:"Rüde", size:"mittel", weight:"22 kg", tone:3, emoji:"🐕",
+    tags:["Senior","ruhig","liebevoll"],
+    short:"Goldener Senior, der einen letzten Lieblingsplatz sucht.",
+    story:"Oskar hat sein ganzes Leben bei einer Familie verbracht — die ihn nach einem Umzug ins Ausland zurückließ. Er ist tief verunsichert, aber unendlich dankbar für jede Streicheleinheit. Er möchte gern auf dem Sofa liegen, gemütliche Runden drehen und niemandem zur Last fallen. Wir suchen ein ruhiges Zuhause, am liebsten ohne andere Tiere.",
+    likes:"Sonnenflecken, Hähnchen, kurze Spaziergänge",
+    notes:"Oskar nimmt Tabletten gegen Arthrose — die laufenden Kosten übernimmt unser Senioren-Patenfonds." },
+  { id:"momo", name:"Momo", breed:"Jack Russell Terrier", age:"2 Jahre", sex:"Rüde", size:"klein", weight:"7 kg", tone:4, emoji:"🐶",
+    tags:["aktiv","verspielt","Stadt geeignet"],
+    short:"Kleiner Energiebündel mit großem Herzen.",
+    story:"Momo ist ein typischer Jack Russell: voller Energie, mutig, witzig. Er liebt Apportieren, klettert auf jedes Hindernis und hat seinen ganz eigenen Kopf. In der Stadt fühlt er sich wohl, solange er genug Auslauf bekommt. Mit konsequenter Erziehung wird er ein toller Begleithund.",
+    likes:"Bälle, Stöckchen, Joggen, neue Orte erkunden",
+    notes:"Momo lernt gerade noch, mit Aufregung umzugehen. Er sollte nicht zu Kleintieren." },
+  { id:"freya", name:"Freya", breed:"Husky-Mix", age:"4 Jahre", sex:"Hündin", size:"groß", weight:"26 kg", tone:5, emoji:"🦊",
+    tags:["sportlich","frei laufend nein","unabhängig"],
+    short:"Wunderschöne Hündin mit dem Charakter einer Husky-Lady.",
+    story:"Freya kam als Fundhund aus Rumänien zu uns. Sie ist freundlich zu Menschen, eigenständig und braucht Menschen, die ihren Charakter respektieren. Freilauf ist tabu — ihr Jagdtrieb ist stark. Eingezäunter Garten wäre perfekt, lange Wanderungen und Dogscooting sind ihre Welt.",
+    likes:"Schnee, Joggen, Garten, Beobachten",
+    notes:"Sucht aktive Menschen mit Hundeerfahrung. Verträgt sich gut mit anderen Hunden, keine Katzen." },
+  { id:"pepper", name:"Pepper", breed:"Beagle", age:"7 Jahre", sex:"Hündin", size:"mittel", weight:"14 kg", tone:1, emoji:"🐕",
+    tags:["familienfreundlich","verträglich","verfressen"],
+    short:"Charmante Beagle-Dame mit ausgeprägter Liebe zum Futter.",
+    story:"Pepper kam mit einem ganzen Wurf zu uns, als ihre Halter sich überfordert sahen. Sie ist eine typische Beagle-Lady: gesellig, neugierig, immer einem Snack hinterher. Sie liebt Kinder, andere Hunde und ist insgesamt ein echter Sonnenschein.",
+    likes:"Schnüffeln, Schmusen, alles Essbare",
+    notes:"Sicheres Umfeld nötig — sie folgt jeder Nasenspur. Ideal für aktive Familien." },
+  { id:"shadow", name:"Shadow", breed:"Schäferhund-Mix", age:"6 Jahre", sex:"Rüde", size:"groß", weight:"34 kg", tone:2, emoji:"🐺",
+    tags:["wachsam","Erfahrung erforderlich","Einzelhund"],
+    short:"Stolzer Begleiter, der seinen Menschen erst auswählt — dann aber für immer.",
+    story:"Shadow wurde von der Polizei sichergestellt. Er hat Vertrauen erst neu lernen müssen — und tut es nun bei zwei Pflegerinnen jeden Tag mehr. Wir suchen für ihn ein hundeerfahrenes Zuhause ohne weitere Tiere und ohne Kinder. Bei richtigen Bezugspersonen wird er ein loyaler Freund fürs Leben.",
+    likes:"klare Strukturen, Spaziergänge im Wald, Spielzeug",
+    notes:"Vermittlung mit Vorgespräch und mehreren Kennenlern-Terminen. Nur an Einzelpersonen oder kinderlose Paare." },
+  { id:"nala", name:"Nala", breed:"Golden Retriever", age:"4 Jahre", sex:"Hündin", size:"groß", weight:"28 kg", tone:3, emoji:"🐩",
+    tags:["familienfreundlich","Therapie-geeignet","verschmust"],
+    short:"Goldenes Wesen mit dem perfekten Familienhund-Profil.",
+    story:"Nala wurde nach einer Scheidung abgegeben, weil sich keiner mehr um sie kümmern konnte. Sie ist ein typischer Goldie: liebevoll, geduldig, ein wenig tollpatschig. Sie liebt Kinder, andere Hunde und insbesondere Wasser. Wäre auch als Therapiehund-Anwärterin denkbar.",
+    likes:"Schwimmen, Apportieren, Streicheleinheiten",
+    notes:"Wartet auf eine Familie, in der sie endlich ankommen darf." },
+];
+</script>
+
+<script src="dogs.js?v=2"></script>
+<script>
+  var list = document.getElementById('dogs-list');
+  renderDogs(list, DOGS);
+  document.querySelectorAll('.dog-filter button').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('.dog-filter button').forEach(function (b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.dataset.filter;
+      var filtered = f === 'all' ? DOGS : DOGS.filter(function (d) { return (d.tags || []).indexOf(f) !== -1; });
+      renderDogs(list, filtered);
+    });
+  });
+</script>
+<div id="dog-modal" class="modal-backdrop" role="dialog" aria-modal="true"></div>
+</body>
+</html>
